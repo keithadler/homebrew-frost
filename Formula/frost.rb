@@ -3,8 +3,8 @@ class Frost < Formula
 
   desc "Readable shell scripting language that is auditable before it runs"
   homepage "https://github.com/keithadler/frost"
-  url "https://files.pythonhosted.org/packages/e9/aa/1ea8a5d56227d1bc7b4a36e19abdeac2b9517261dc94447318dd7fbf928e/frostlang-0.11.0.tar.gz"
-  sha256 "debbb754a0fcd4e40afb3b80a637db3a32133c0b92c7a4c6ce6491b9d87cfbe3"
+  url "https://files.pythonhosted.org/packages/fb/67/34d76fddee690c67dc381466e1e0c222be3f1043950966a1b24832d23d38/frostlang-0.12.0.tar.gz"
+  sha256 "44aafe0dfbea749cee49ed7cc160639319042aec4a524ec9f8031094a69c7fce"
   license "MIT"
 
   depends_on "python@3.12"
